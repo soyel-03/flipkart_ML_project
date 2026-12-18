@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+scikit-learn
+statsmodels
+joblib
+python-pptx
+jupyter
+nbconvert
+nbformat
